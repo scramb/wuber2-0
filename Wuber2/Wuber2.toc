@@ -4,6 +4,7 @@
 ## Notes-deDE: Ruf dir einen Hexer wie ein Taxi. Alle Fahrer sind immer sichtbar, der bestbewertete steht oben.
 ## Author: scramb
 ## X-License: GPL-3.0-only
+## X-Curse-Project-ID: 1927242
 ## Version: @project-version@
 ## IconTexture: Interface\Icons\Spell_Shadow_Twilight
 ## SavedVariables: Wuber2DB
