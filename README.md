@@ -25,11 +25,11 @@ See for yourself: the whole order is one short file, [`Ranking.lua`](Wuber2/Core
 
 ## Install
 
-1. Download this repository (Code, Download ZIP).
-2. Copy the folder `Wuber2` into `World of Warcraft\_forever_\Interface\AddOns`.
+1. Download the newest `Wuber2-...-forever.zip` from the [releases](https://github.com/scramb/wuber2-0/releases).
+2. Unzip it and copy the folder `Wuber2` into `World of Warcraft\_forever_\Interface\AddOns`.
 3. Restart the game and type `/wuber2`.
 
-Status: version 0.1.0. The tests run whole clients against each other outside the game; **it has not been played in the real client yet**. Please report what you find in the issues.
+Status: version 0.1.0. The tests run whole clients against each other outside the game; **it has only been tried briefly in the real client so far**. Please report what you find in the issues.
 
 ## Use
 

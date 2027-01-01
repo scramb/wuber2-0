@@ -25,11 +25,11 @@ Prüf es nach: Die ganze Sortierung ist eine kurze Datei, [`Ranking.lua`](Wuber2
 
 ## Installieren
 
-1. Dieses Repository herunterladen (Code, Download ZIP).
-2. Den Ordner `Wuber2` nach `World of Warcraft\_forever_\Interface\AddOns` kopieren.
+1. Die neueste `Wuber2-...-forever.zip` bei den [Releases](https://github.com/scramb/wuber2-0/releases) herunterladen.
+2. Entpacken und den Ordner `Wuber2` nach `World of Warcraft\_forever_\Interface\AddOns` kopieren.
 3. Das Spiel neu starten und `/wuber2` eingeben.
 
-Stand: Version 0.1.0. Die Tests lassen ganze Clients außerhalb des Spiels gegeneinander laufen; **im echten Spiel wurde es noch nicht ausprobiert**. Fehler bitte als Issue melden.
+Stand: Version 0.1.0. Die Tests lassen ganze Clients außerhalb des Spiels gegeneinander laufen; **im echten Spiel wurde es bisher nur kurz ausprobiert**. Fehler bitte als Issue melden.
 
 ## Benutzen
 
