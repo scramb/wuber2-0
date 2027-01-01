@@ -1,0 +1,16 @@
+package-as: Wuber2
+
+# The addon sits in a folder of its own in the repository.
+move-folders:
+  Wuber2/Wuber2: Wuber2
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - assets
+  - docs
+  - tests
+  - README.md
+  - README.de.md

@@ -1,7 +1,6 @@
 -- Namespace, saved variables, event plumbing and small helpers.
 local ADDON, ns = ...
 
-ns.VERSION = "0.1.0"
 ns.RITUAL_OF_SUMMONING = 698
 
 -- The client can hand addons "secret" values during encounters. They must not be
