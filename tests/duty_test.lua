@@ -1,0 +1,23 @@
+local ns = {}
+assert(loadfile("Wuber2/Core/Duty.lua"))("Wuber2", ns)
+local Accept, now = ns.Duty.Accept, 1000000
+
+test("just connected: the claim is believed", function()
+	equal(Accept(nil, now - 7200, now, now - 10), now - 7200)
+end)
+test("the future and more than 24 hours count as now", function()
+	equal(Accept(nil, now + 500, now, now), now)
+	equal(Accept(nil, 0, now, now), now)
+	equal(Accept(nil, now - 24 * 3600 - 1, now, now), now)
+end)
+test("a start can only move later", function()
+	equal(Accept({ start = now - 600 }, now - 7200, now, now - 9000), now - 600)
+	equal(Accept({ start = now - 600 }, now - 100, now, now - 9000), now - 100)
+end)
+test("a new shift cannot start before the last one ended", function()
+	equal(Accept({ start = 0, ended = now - 50 }, now - 7200, now, now - 9000), now - 50)
+end)
+test("somebody I should have heard long ago cannot claim hours", function()
+	equal(Accept(nil, now - 7200, now, now - 3600), now - ns.Duty.GRACE)
+	equal(Accept(nil, now - 60, now, now - 3600), now - 60)
+end)

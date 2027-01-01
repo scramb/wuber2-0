@@ -1,0 +1,29 @@
+## Interface: 16001
+## Title: Wuber 2
+## Notes: Call a Warlock summon like a ride. Every driver is always listed, best rated first.
+## Notes-deDE: Ruf dir einen Hexer wie ein Taxi. Alle Fahrer sind immer sichtbar, der bestbewertete steht oben.
+## Author: scramb
+## X-License: GPL-3.0-only
+## Version: 0.1.0
+## IconTexture: Interface\Icons\Spell_Shadow_Twilight
+## SavedVariables: Wuber2DB
+## SavedVariablesPerCharacter: Wuber2CharDB
+
+Core\Init.lua
+Core\Locale.lua
+Core\Protocol.lua
+Core\Ratings.lua
+Core\Duty.lua
+Core\Ranking.lua
+Net\Network.lua
+Net\Board.lua
+Ride\Rider.lua
+Ride\Driver.lua
+UI\Widgets.lua
+UI\Window.lua
+UI\RideTab.lua
+UI\DriveTab.lua
+UI\TripsTab.lua
+UI\RankingTab.lua
+UI\SummonButton.lua
+UI\Commands.lua

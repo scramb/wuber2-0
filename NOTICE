@@ -1,0 +1,13 @@
+Wuber 2
+Copyright (C) 2027 scramb and contributors
+GNU General Public License, version 3 only (see LICENSE).
+
+Wuber 2 is a new code base modelled on Wuber by Anita Lift
+(https://github.com/WuberAddon/wuber, GPL-3.0-only, archived). The idea, the course of a
+ride and the knowledge of the WoW Forever client in Wuber's public field notes come from
+there; the rules for spelling player names in Wuber2/Core/Init.lua follow Wuber's. No art,
+sounds or texts of Wuber are included. Wuber 2 is an independent project and is not run or
+endorsed by Wuber's author.
+
+World of Warcraft is a trademark of Blizzard Entertainment. Wuber 2 is not affiliated with
+Blizzard.
