@@ -1,20 +1,27 @@
 # Wuber 2
 
-Call a Warlock summon like a ride, in World of Warcraft: Forever. You see every Warlock on duty, where they summon to, what they charge and how they are rated, and you pick one.
+**Warlock summons for World of Warcraft: Forever. The best rated driver stands first. Always.**
 
-Wuber 2 is a new, fully open code base modelled on [Wuber](https://github.com/WuberAddon/wuber) by Anita Lift, which ended with version 4.2.0. Thank you for the original.
+*[Deutsch](README.de.md)*
 
-*Deutsch: Das Addon spricht Deutsch. Wie das Ranking funktioniert, steht ausführlich in [docs/RANKING.de.md](docs/RANKING.de.md).*
+You see every Warlock on duty, where they summon to, what they charge and how they are rated. You pick one, get invited and get summoned.
 
-## The ranking in three lines
+## Who stands first?
 
-1. **The best rated driver stands first.**
-2. **Same rating: whoever has been on duty longer stands higher.**
-3. **Every driver is listed, with their rating, and you can pick any of them.**
+1. **The best rating stands first.**
+2. **Same rating: whoever has been on duty longer.**
+3. **Everybody is listed**, with their rating, and you choose freely.
 
-There is no paid place, no badge that moves anybody, no list of names and no setting that changes the order. The whole ranking is one short file, [`Ranking.lua`](Wuber2/Core/Ranking.lua), and a test fails if it ever looks at anything but the rating, the start of duty and, for an exact tie, the name.
+| # | Driver | Rating (votes) | On duty | Why here |
+|---|---|---|---|---|
+| 1 | Aldra | 4.90 (10) | 0h 20m | highest rating |
+| 2 | Borin | 4.75 (4) | 3h 10m | same rating as Cetra, longer on duty |
+| 3 | Cetra | 4.75 (80) | 1h 05m | same rating as Borin, shorter on duty |
+| 4 | Elin | new (0) | 5h 00m | no votes yet |
 
-**[How the ranking works, in detail](docs/RANKING.md)** ([deutsch](docs/RANKING.de.md)), including what it cannot prevent.
+**Nobody can buy, unlock or set a better place, the authors included.** No paid places, no founder perks, no favourites on top, no hidden lists. Click a driver in the game to see why they stand there and who gave which stars.
+
+See for yourself: the whole order is one short file, [`Ranking.lua`](Wuber2/Core/Ranking.lua). Everything about votes, duty time and **what the system cannot prevent** (second characters, modified addons) is in **[How the ranking works](docs/RANKING.md)**.
 
 ## Install
 
@@ -57,6 +64,10 @@ Wuber 2 covers the heart of it: the list, booking, queue, invites, summoning, tr
     lua5.1 tests/run.lua      # all tests
 
 The messages between clients are described in [docs/PROTOCOL.md](docs/PROTOCOL.md). Issues and pull requests are welcome. A change that gives anybody a better place by other means than votes and time on duty will not be merged.
+
+## Where it comes from
+
+Wuber 2 is a new code base modelled on [Wuber](https://github.com/WuberAddon/wuber) by Anita Lift, which ended with version 4.2.0. Thank you for the original. Wuber 2 is an independent project.
 
 ## Licence
 
